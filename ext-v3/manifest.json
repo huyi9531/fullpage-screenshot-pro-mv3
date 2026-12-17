@@ -1,0 +1,62 @@
+{
+  "manifest_version": 3,
+  "name": "一键完整网页截图Pro",
+  "version": "10.8.5",
+  "default_locale": "zh",
+  "description": "__MSG_appDesc__",
+  "minimum_chrome_version": "110",
+  "icons": {
+    "128": "images/icon.png",
+    "16": "images/icon.png",
+    "48": "images/icon.png",
+    "64": "images/icon.png"
+  },
+  "action": {
+    "default_icon": "images/icon.png",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "js/sw.js"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      }
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "unlimitedStorage",
+    "history",
+    "contextMenus",
+    "management",
+    "bookmarks",
+    "tabs",
+    "cookies",
+    "notifications",
+    "downloads",
+    "webNavigation",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "file:///*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "p/*"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "options_page": "options.html",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqxPRSgatGQQuO+y5pxWw4pXy8ICi9S0+hIzaN/wMNO8xGOa5W6+69F5/3ttTkNl4jRPe+U6IulJ2QtUV5wao8RdKd9pH8W7keOiFeeC9QEW4YX4ImWmHso5drvrfZFKVjE+T+0x9PtWaGCLEmzz5BsOJbwNJ+zCx87mxZboGQql1J6BypPfgEzHSq+qFYOPohZexPJ2POHHymODyisiaqjdvciZ0d2afLd3BuB9PDT0sri9ft1oHe1u9lqbwiBAfcb0XZ2JMFcLny/n5oOPIovW0KjxFLFGS7LyeRUv/B8fgxzqggUodGZsa1pRISkS2bcl96Y15Pp9ELvWpi+6buQIDAQAB"
+}

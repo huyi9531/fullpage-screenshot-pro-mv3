@@ -1,0 +1,35 @@
+{
+   "background": {
+      "persistent": true,
+      "scripts": [ "js/jquery.min.js", "js/background.js" ]
+   },
+   "browser_action": {
+      "default_icon": "images/icon.png",
+      "default_popup": "popup.html"
+   },
+   "commands": {
+      "_execute_browser_action": {
+         "suggested_key": {
+            "default": "Alt+Shift+P"
+         }
+      }
+   },
+   "content_security_policy": "script-src 'self' 'unsafe-eval'; object-src 'self'",
+   "default_locale": "zh",
+   "description": "__MSG_appDesc__",
+   "icons": {
+      "128": "images/icon.png",
+      "16": "images/icon.png",
+      "48": "images/icon.png",
+      "64": "images/icon.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqxPRSgatGQQuO+y5pxWw4pXy8ICi9S0+hIzaN/wMNO8xGOa5W6+69F5/3ttTkNl4jRPe+U6IulJ2QtUV5wao8RdKd9pH8W7keOiFeeC9QEW4YX4ImWmHso5drvrfZFKVjE+T+0x9PtWaGCLEmzz5BsOJbwNJ+zCx87mxZboGQql1J6BypPfgEzHSq+qFYOPohZexPJ2POHHymODyisiaqjdvciZ0d2afLd3BuB9PDT0sri9ft1oHe1u9lqbwiBAfcb0XZ2JMFcLny/n5oOPIovW0KjxFLFGS7LyeRUv/B8fgxzqggUodGZsa1pRISkS2bcl96Y15Pp9ELvWpi+6buQIDAQAB",
+   "manifest_version": 2,
+   "minimum_chrome_version": "49",
+   "name": "一键完整网页截图Pro",
+   "options_page": "options.html",
+   "permissions": [ "activeTab", "storage", "unlimitedStorage", "history", "contextMenus", "management", "bookmarks", "storage", "tabs", "cookies", "notifications", "downloads", "webRequest", "webRequestBlocking", "\u003Call_urls>", "webNavigation", "file://*/*" ],
+   "update_url": "http://upext.chrome.360.cn/intf.php?method=ExtUpdate.query",
+   "version": "10.8.5",
+   "web_accessible_resources": [ "p/*" ]
+}

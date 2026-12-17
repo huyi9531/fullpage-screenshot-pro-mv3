@@ -1,0 +1,21 @@
+# gitleaks allowlist for this repo.
+# The only findings come from the original 360 extension assets that are
+# committed untouched for reproducibility:
+#   - manifest.json "key" is the extension's PUBLIC RSA key (not a secret)
+#   - a public Google API key inside the vendor JS bundles
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "360 原版扩展 bundle 里自带的公开 Google API key（第三方打包代码，非本仓库凭证）"
+targetRules = ["gcp-api-key", "generic-api-key"]
+paths = [
+  '''^(ext-v3|orig-10\.8\.5)/(popup\.fa1ad58d|options\.f918b07a|capture\.841320d8|editor\.d669ab84)\.js$''',
+]
+
+[[allowlists]]
+description = "manifest.json 的 key 是扩展公共公钥（用于固定扩展 ID），不是凭证"
+targetRules = ["generic-api-key"]
+paths = [
+  '''^(ext-v3|orig-10\.8\.5)/manifest\.json$''',
+]
